@@ -20,8 +20,8 @@ Apresentar o Kotlin como uma linguagem moderna para a JVM, investigando sua orig
 | Paulo Gabriel Leite Landim           | [@LandimPG](https://github.com/LandimPG)               |
 | Salomão Rodrigues Silva              | [@salomaosilvaa](https://github.com/salomaosilvaa)     |
 | André Wesley Barbosa Rodrigues Filho | [@awesleyy](https://github.com/awesleyy)               |
-| Ramona Vitória Clemente Cardoso      | GitHub a informar                                      |
-| Pedro Kauan Cardoso da Silva         | GitHub a informar                                      |
+| Ramona Vitória Clemente Cardoso      | [@ramona-dev](https://github.com/ramona-dev)                                    |
+| Pedro Kauan Cardoso da Silva         | [@DevPKauan01](https://github.com/DevPKauan01)                                    |
 
 ## Conteúdo
 
