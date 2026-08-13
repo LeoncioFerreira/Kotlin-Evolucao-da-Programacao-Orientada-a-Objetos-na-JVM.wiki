@@ -16,13 +16,13 @@ Apresentar Kotlin como uma linguagem moderna para a JVM, investigando sua origem
 
 | Integrante | Tema | Página |
 | --- | --- | --- |
-| Salomão | História do Java e do Kotlin | [[História do Java e do Kotlin]] |
-| André | Classes e objetos em Kotlin | [[Classes e objetos em Kotlin]] |
-| Leôncio | Recursos modernos e concisão do Kotlin | [[Recursos modernos e concisão do Kotlin]] |
-| Pedro Kauan | Interfaces, coleções e inversão de dependência | [[Interfaces, coleções e inversão de dependência]] |
-| Ramona | Null safety, conversões seguras e tratamento de erros | [[Null safety, conversões seguras e tratamento de erros]] |
-| Paulo | Kotlin versus Java, aplicações e ecossistema | [[Kotlin versus Java, aplicações e ecossistema]] |
-| Pedro Igor | Kotlin e aplicações mobile com Jetpack Compose | [[Kotlin e aplicações mobile com Jetpack Compose]] |
+| Salomão | História do Java e do Kotlin | [[História do Java e do Kotlin|Historia-do-Java-e-do-Kotlin]] |
+| André | Classes e objetos em Kotlin | [[Classes e objetos em Kotlin|Classes-e-objetos-em-Kotlin]] |
+| Leôncio | Recursos modernos e concisão do Kotlin | [[Recursos modernos e concisão do Kotlin|Recursos-modernos-e-concisao-do-Kotlin]] |
+| Pedro Kauan | Interfaces, coleções e inversão de dependência | [[Interfaces, coleções e inversão de dependência|Interfaces-colecoes-e-inversao-de-dependencia]] |
+| Ramona | Null safety, conversões seguras e tratamento de erros | [[Null safety, conversões seguras e tratamento de erros|Null-safety-conversoes-seguras-e-tratamento-de-erros]] |
+| Paulo | Kotlin versus Java, aplicações e ecossistema | [[Kotlin versus Java, aplicações e ecossistema|Kotlin-versus-Java-aplicacoes-e-ecossistema]] |
+| Pedro Igor | Kotlin e aplicações mobile com Jetpack Compose | [[Kotlin e aplicações mobile com Jetpack Compose|Kotlin-e-aplicacoes-mobile-com-Jetpack-Compose]] |
 
 ## Padrão das páginas
 
