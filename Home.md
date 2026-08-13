@@ -4,43 +4,29 @@ Trabalho prático da disciplina de Paradigmas de Programação do curso de Engen
 
 **Professor:** Rafael Will Macedo de Araujo
 
-## Questão norteadora definida pelo grupo
+## Questão norteadora
 
 > Kotlin substitui Java ou as duas linguagens continuarão coexistindo na JVM?
 
 ## Objetivo
 
-Apresentar o Kotlin como uma linguagem moderna para a JVM, investigando sua origem, seus principais recursos, aplicações, vantagens, limitações e diferenças em relação ao Java. Como aplicação prática, o grupo desenvolverá um sistema acadêmico executado pelo terminal.
+Apresentar Kotlin como uma linguagem moderna para a JVM, investigando sua origem, seus principais recursos, aplicações, vantagens, limitações e diferenças em relação a Java.
 
-## Integrantes
+## Organização do trabalho
 
-| Nome                                 | GitHub                                                 |
-| ------------------------------------ | ------------------------------------------------------ |
-| Leôncio Ferreira Flores Neto         | [@LeoncioFerreira](https://github.com/LeoncioFerreira) |
-| Paulo Gabriel Leite Landim           | [@LandimPG](https://github.com/LandimPG)               |
-| Salomão Rodrigues Silva              | [@salomaosilvaa](https://github.com/salomaosilvaa)     |
-| André Wesley Barbosa Rodrigues Filho | [@awesleyy](https://github.com/awesleyy)               |
-| Ramona Vitória Clemente Cardoso      | [@ramona-dev](https://github.com/ramona-dev)                                    |
-| Pedro Kauan Cardoso da Silva         | [@DevPKauan01](https://github.com/DevPKauan01)                                    |
+| Integrante | Tema | Página |
+| --- | --- | --- |
+| Salomão | História do Java e do Kotlin | [[História do Java e do Kotlin]] |
+| André | Classes e objetos em Kotlin | [[Classes e objetos em Kotlin]] |
+| Leôncio | Recursos modernos e concisão do Kotlin | [[Recursos modernos e concisão do Kotlin]] |
+| Pedro Kauan | Interfaces, coleções e inversão de dependência | [[Interfaces, coleções e inversão de dependência]] |
+| Ramona | Null safety, conversões seguras e tratamento de erros | [[Null safety, conversões seguras e tratamento de erros]] |
+| Paulo | Kotlin versus Java, aplicações e ecossistema | [[Kotlin versus Java, aplicações e ecossistema]] |
+| Pedro Igor | Kotlin e aplicações mobile com Jetpack Compose | [[Kotlin e aplicações mobile com Jetpack Compose]] |
 
-## Conteúdo
+## Padrão das páginas
 
-1. [[História do Java, JVM e Kotlin]]
-2. [[Tipos básicos e segurança no Kotlin]]
-3. [[Orientação a objetos e validações]]
-4. [[Cálculo de média em Kotlin e Java]]
-5. [[Interfaces, repositórios e null safety]]
-6. [[Programação funcional e funções de extensão]]
-7. [[MVC e interface pelo terminal]]
-8. [[Interoperabilidade entre Kotlin e Java]]
-9. [[Aplicações, vantagens e limitações]]
-10. [[Instalação e execução]]
-11. [[Referências gerais]]
-12. [[Classes e Objetos no Kotlin]]
-
-## Protótipo
-
-O sistema permite cadastrar alunos e disciplinas, registrar duas notas por disciplina, calcular médias, determinar a situação acadêmica, consultar relatórios e visualizar estatísticas da turma.
+Cada página deve conter explicação conceitual, exemplos, relação com o projeto quando aplicável e referências confiáveis com hyperlinks.
 
 ## Repositório
 
