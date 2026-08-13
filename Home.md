@@ -36,6 +36,7 @@ Apresentar o Kotlin como uma linguagem moderna para a JVM, investigando sua orig
 9. [[Aplicações, vantagens e limitações]]
 10. [[Instalação e execução]]
 11. [[Referências gerais]]
+12. [[Classes e Objetos no Kotlin]]
 
 ## Protótipo
 
