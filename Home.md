@@ -22,7 +22,6 @@ Apresentar Kotlin como uma linguagem moderna para a JVM, investigando sua origem
 | Pedro Kauan | Interfaces, coleções e inversão de dependência | [Acessar página](Interfaces-colecoes-e-inversao-de-dependencia) |
 | Ramona | Null safety, conversões seguras e tratamento de erros | [Acessar página](Null-safety-conversoes-seguras-e-tratamento-de-erros) |
 | Paulo | Kotlin versus Java, aplicações e ecossistema | [Acessar página](Kotlin-versus-Java-aplicacoes-e-ecossistema) |
-| Pedro Igor | Kotlin e aplicações mobile com Jetpack Compose | [Acessar página](Kotlin-e-aplicacoes-mobile-com-Jetpack-Compose) |
 
 ## Padrão das páginas
 
