@@ -70,9 +70,9 @@ A documentação oficial do Kotlin possui uma curadoria de livros recomendados p
 
 ## 6. Resumo das Referências
 
-- [Vídeo de Instalação no Windows](https://www.youtube.com/watch?v=PKXc7GWsMiI)
-- [Vídeo de Instalação no Linux](https://www.youtube.com/watch?v=gvDbg5lT8Z8)
-- [Curso Básico no YouTube](https://www.youtube.com/watch?v=Kd3msE3lMuc&list=PLlGFv5gh9fBIJ8SEaQ_AKon-uenAlUb)
+- [Vídeo de Instalação no Windows](https://youtu.be/PKXc7GWsMiI?si=LcOl0i6pawJsIvsK)
+- [Vídeo de Instalação no Linux](https://youtu.be/gvDbg5lT8Z8?si=L12-GNQhlxuM14RG)
+- [Curso Básico no YouTube](https://youtube.com/playlist?list=PLlGFv5gh9fBIJ8SEaQ_AKon-uenAlUbjE&si=jUoupjbHtSMQVKPF)
 - [JetBrains Academy / Hyperskill (Com Certificado)](https://hyperskill.org/providers/2?category=4)
 - [Kotlin Koans — Exercícios Práticos Interativos](https://academy.jetbrains.com/course/16628)
 - [Documentação Oficial de Livros de Kotlin](https://kotlinlang.org/docs/books.html)
