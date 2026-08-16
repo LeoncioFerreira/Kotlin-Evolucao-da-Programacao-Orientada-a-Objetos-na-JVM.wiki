@@ -8,7 +8,7 @@ Para começar a programar em Kotlin, é necessário configurar o **Java Developm
 
 Confira os tutoriais em vídeo específicos para o seu sistema operacional:
 
-- **Windows:** [Como instalar e configurar o Kotlin no Windows (YouTube)](https://www.youtube.com/watch?v=PKXc7GWsMiI)
+- **Windows:** [Como instalar e configurar o Kotlin no Windows (YouTube)](https://youtu.be/PKXc7GWsMiI?si=LcOl0i6pawJsIvsK)
 - **Linux:** [Como instalar e configurar o Kotlin no Linux (YouTube)](https://youtu.be/gvDbg5lT8Z8?si=L12-GNQhlxuM14RG)
 
 ---
