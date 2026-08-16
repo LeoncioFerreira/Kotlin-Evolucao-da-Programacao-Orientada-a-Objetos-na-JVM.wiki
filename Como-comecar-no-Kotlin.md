@@ -10,8 +10,8 @@ Para começar a programar em Kotlin, é necessário configurar o **Java Developm
 
 Confira os tutoriais em vídeo específicos para o seu sistema operacional:
 
-- **Windows:** [Como instalar e configurar o Kotlin no Windows (YouTube)](https://www.youtube.com/watch?v=PKXc7GWsMiI)
-- **Linux:** [Como instalar e configurar o Kotlin no Linux (YouTube)](https://www.youtube.com/watch?v=gvDbg5lT8Z8)
+- **Windows:** [Como instalar e configurar o Kotlin no Windows (YouTube)](https://youtu.be/PKXc7GWsMiI?si=nWSo5PY5-OhJjwtS)
+- **Linux:** [Como instalar e configurar o Kotlin no Linux (YouTube)](https://youtu.be/gvDbg5lT8Z8?si=L12-GNQhlxuM14RG)
 
 ---
 
@@ -19,7 +19,7 @@ Confira os tutoriais em vídeo específicos para o seu sistema operacional:
 
 Para dar os primeiros passos na sintaxe e nos conceitos fundamentais da linguagem, recomendamos o curso completo em playlist no YouTube:
 
-- **Curso:** [Curso de Kotlin para Iniciantes (Playlist no YouTube)](https://www.youtube.com/watch?v=Kd3msE3lMuc&list=PLlGFv5gh9fBIJ8SEaQ_AKon-uenAlUb)
+- **Curso:** [Curso de Kotlin para Iniciantes (Playlist no YouTube)](https://youtube.com/playlist?list=PLlGFv5gh9fBIJ8SEaQ_AKon-uenAlUbjE&si=jUoupjbHtSMQVKPF)
 
 **O que você vai aprender:**
 - Sintaxe básica da linguagem e declaração de variáveis (`val` e `var`).
