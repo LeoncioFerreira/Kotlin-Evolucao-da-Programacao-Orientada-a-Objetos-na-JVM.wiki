@@ -1,6 +1,4 @@
-# Como começar no Kotlin
-
-Seja você um iniciante na programação ou um desenvolvedor vindo de outra linguagem (como Java), este guia reúne os melhores recursos — vídeos de instalação, cursos em vídeo, plataformas interativas com certificado e livros recomendados — para começar a estudar Kotlin.
+Seja você um iniciante na programação ou um desenvolvedor vindo de outra linguagem (como Java ou Python), este guia reúne os melhores recursos — vídeos de instalação, cursos em vídeo, plataformas interativas com certificado e livros recomendados — para começar a estudar Kotlin.
 
 ---
 
