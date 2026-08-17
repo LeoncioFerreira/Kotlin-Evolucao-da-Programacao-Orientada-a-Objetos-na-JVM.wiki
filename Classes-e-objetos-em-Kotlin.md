@@ -1,6 +1,6 @@
 # Classes e objetos em Kotlin
 
-**Responsável:** André
+**Responsável:** André Wesley
 
 ## Classes, objetos e construtores
 
