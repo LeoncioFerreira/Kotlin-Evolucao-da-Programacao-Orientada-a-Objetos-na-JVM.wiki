@@ -411,10 +411,10 @@ A classe `Nota` representa os valores das notas, enquanto `CalculadoraDeMedia` c
 
 ## Referências
 
-* [[Kotlin Documentation — Classes](https://kotlinlang.org/docs/classes.html)](https://kotlinlang.org/docs/classes.html)
-* [[Kotlin Documentation — Properties](https://kotlinlang.org/docs/properties.html)](https://kotlinlang.org/docs/properties.html)
-* [[Kotlin Documentation — Visibility modifiers](https://kotlinlang.org/docs/visibility-modifiers.html)](https://kotlinlang.org/docs/visibility-modifiers.html)
-* [[Kotlin Documentation — Inheritance](https://kotlinlang.org/docs/inheritance.html)](https://kotlinlang.org/docs/inheritance.html)
-* [[Kotlin Documentation — Interfaces](https://kotlinlang.org/docs/interfaces.html)](https://kotlinlang.org/docs/interfaces.html)
-* [[Kotlin Documentation — Object declarations and expressions](https://kotlinlang.org/docs/object-declarations.html)](https://kotlinlang.org/docs/object-declarations.html)
-* [[Kotlin Documentation — Basic syntax](https://kotlinlang.org/docs/basic-syntax.html)](https://kotlinlang.org/docs/basic-syntax.html)
+- [Kotlin Documentation — Classes](https://kotlinlang.org/docs/classes.html)
+- [Kotlin Documentation — Properties](https://kotlinlang.org/docs/properties.html)
+- [Kotlin Documentation — Visibility Modifiers](https://kotlinlang.org/docs/visibility-modifiers.html)
+- [Kotlin Documentation — Inheritance](https://kotlinlang.org/docs/inheritance.html)
+- [Kotlin Documentation — Interfaces](https://kotlinlang.org/docs/interfaces.html)
+- [Kotlin Documentation — Object Declarations and Expressions](https://kotlinlang.org/docs/object-declarations.html)
+- [Kotlin Documentation — Basic Syntax](https://kotlinlang.org/docs/basic-syntax.html)
