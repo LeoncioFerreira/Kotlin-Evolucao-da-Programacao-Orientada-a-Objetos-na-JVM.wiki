@@ -13,7 +13,7 @@ A diferença fundamental entre elas não está em "onde rodam", pois **ambas as 
 
 Enquanto o Java tradicional exige que você crie dezenas de linhas para representar um simples objeto de dados, o Kotlin resolve isso com uma única linha usando `data class`.
 
-## 2. Interoperabilidade (O Trunfo do Kotlin)
+## 2. Interoperabilidade 
 
 O maior motivo para o sucesso meteórico do Kotlin não é apenas o fato de ser uma linguagem melhor, mas sim a sua **interoperabilidade 100% perfeita com o Java**. 
 > **Interoperabilidade** significa a capacidade de dois sistemas ou linguagens diferentes trabalharem juntos sem esforço. No caso do Kotlin e Java, você não precisa jogar um sistema de 10 anos escrito em Java no lixo para usar Kotlin. Você pode ter um projeto onde o arquivo `Aluno.java` conversa perfeitamente com o arquivo `Calculadora.kt` de forma nativa.
@@ -68,7 +68,7 @@ Embora o Kotlin pareça superior em sintaxe, no mundo corporativo a escolha de u
 * **O Peso dos Sistemas Legados e do Mercado:** O mundo financeiro e corporativo foi construído em Java nos últimos 25 anos. As empresas não jogam sistemas estáveis (que movimentam bilhões) no lixo só para ter "menos linhas de código" em Kotlin. É mais barato e seguro continuar mantendo em Java. Além disso, as universidades ensinam Java por padrão, tornando a mão de obra farta e mais acessível. Migrar para Kotlin exigiria retreinar centenas de funcionários, gerando custos altíssimos de inércia.
 * **A Reação do Java Moderno:** A Oracle (dona do Java) acordou. Nas versões recentes (Java 17 e 21), a linguagem introduziu recursos que "copiam" as melhores partes do Kotlin. O Java agora possui **Records** (que são as *data classes* do Java, eliminando aquele *boilerplate* clássico). E mais importante: o Java 21 lançou as **Virtual Threads**, um modelo de paralelismo que faz o mesmo que as Corrotinas do Kotlin, mas direto na máquina virtual, sendo considerado por muitos arquitetos uma solução mais limpa.
 
-## 7. Cenários de adoção (O Veredito)
+## 7. Cenários de adoção 
 
 * **Quando usar Kotlin:** 
   1. É a escolha incontestável, soberana e oficial para **Aplicativos Android**.
