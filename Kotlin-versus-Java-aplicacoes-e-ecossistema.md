@@ -42,7 +42,10 @@ Aqui o Kotlin vence o Java tradicional, aumentando a produtividade por dois moti
 
 O Kotlin deixou de ser apenas uma linguagem alternativa e hoje domina vários cenários:
 
-- **Mobile (Android):** Em 2019, o Google anunciou o modelo "Kotlin-first". Hoje, o Kotlin é a linguagem oficial, principal e recomendada para qualquer aplicativo Android, substituindo amplamente o Java.
+- **Mobile (Android):** Em 2019, o Google anunciou o modelo "Kotlin-first", tornando o Kotlin a linguagem oficial absoluta para desenvolvimento de aplicativos Android. Mas **por que o Kotlin dominou o Android tão rápido?**
+  1. **A estagnação do Java no Android:** Por causa de brigas judiciais de patentes entre o Google e a Oracle (dona do Java), o Android ficou "preso" por muitos anos usando a versão antiga do Java 6 e 7, sem os recursos modernos. O Kotlin surgiu como uma forma legal e genial de programar de forma moderna gerando o mesmo Bytecode antigo que os celulares precisavam.
+  2. **Crashes por Falta de Segurança (Null Safety):** Aplicativos de celular não podem simplesmente "travar" e fechar na cara do usuário. E o erro número 1 que causava travamentos em apps Android em Java era o `NullPointerException`. A *Null Safety* nativa do Kotlin resolveu o maior pesadelo dos desenvolvedores mobile.
+  3. **Travamentos de Tela e Corrotinas:** No Android, você não pode baixar uma imagem na mesma "linha" de execução que desenha a tela (se fizer isso, a tela congela). Em Java, fazer processos secundários (assíncronos) exigia um código complexo e propenso a falhas de memória (*Callback Hell* ou `AsyncTask`). Com as Corrotinas do Kotlin, fazer requisições de rede complexas sem travar a tela virou algo trivial.
 - **Backend / Servidores:** Graças ao _Spring Boot_ (o framework de servidores mais famoso do mundo Java), que passou a dar suporte nativo ao Kotlin, empresas gigantes como **Netflix, Uber, Pinterest e Nubank** utilizam Kotlin para construir seus sistemas corporativos.
 - **Multiplataforma (KMP - Kotlin Multiplatform):** Um movimento recente onde você escreve as regras de negócio em Kotlin uma única vez e o compilador gera o aplicativo nativo tanto para **Android** quanto para **iOS**.
 
@@ -86,5 +89,5 @@ Embora o Kotlin pareça superior em sintaxe, no mundo corporativo a escolha de u
 3. [Oracle Java Documentation - Record Classes (JEP 395)](https://openjdk.org/jeps/395) *(Referência técnica sobre como o Java moderno resolveu a verbosidade de dados)*
 4. [Oracle Java Documentation - Virtual Threads (JEP 444)](https://openjdk.org/jeps/444) *(Documentação oficial do Projeto Loom, detalhando como o Java 21 trouxe concorrência leve nativa, similar às Corrotinas)*
 5. [Baeldung - Kotlin vs Java: Principais diferenças e vantagens](https://www.baeldung.com/kotlin/java-vs-kotlin) *(Análise sobre vantagens de mercado e compilação)*
-6. [DZone - The True Cost of Adopting Kotlin](https://dzone.com/articles/the-true-cost-of-adopting-kotlin) *(Artigo sobre os custos de treinamento, tempo de build e manutenção de equipes corporativas)*
+6. [JetBrains Blog - Helping Decision Makers Say Yes to Kotlin](https://blog.jetbrains.com/kotlin/2025/11/helping-decision-makers-say-yes-to-kotlin/) *(Artigo abordando a análise corporativa de adoção, custos de treinamento e ganhos de produtividade na transição para o Kotlin)*
 7. [JetBrains Blog - Kotlin Compile Times](https://blog.jetbrains.com/kotlin/2021/08/kotlin-1-5-30-rc-released/) *(A própria JetBrains frequentemente aborda o desafio arquitetural de otimizar a velocidade do compilador do Kotlin em relação ao Java)*
